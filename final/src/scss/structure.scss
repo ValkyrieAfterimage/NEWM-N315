@@ -1,0 +1,27 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body,
+a,
+input {
+  font-family: MarkOT;
+  text-decoration: none;
+}
+
+@font-face {
+  font-family: MarkOT;
+  src: url("../fonts/MarkOT/MarkOT.ttf");
+}
+
+@font-face {
+  font-family: MarkOTBold;
+  src: url("../fonts/MarkOT/MarkOT-Bold.ttf");
+}
+
+@font-face {
+  font-family: FilsonPro;
+  src: url("../fonts/FilsonPro/FilsonProMedium.otf");
+}

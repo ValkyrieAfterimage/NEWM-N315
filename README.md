@@ -2,9 +2,11 @@
 
 Repository for my NEWM-N315 homework assignment submissions.
 
-## Most Recent Assignment: Homework eight
+## Most Recent Assignment: Final
 
-https://in-info-web4.luddy.indianapolis.iu.edu/~katiej/NEWM-N315/homework-eight/
+https://in-info-web4.luddy.indianapolis.iu.edu/~katiej/NEWM-N315/final/
+
+A recreation of the Keurig homepage.
 
 ## Assignment archive
 
@@ -39,3 +41,11 @@ https://in-info-web4.luddy.indianapolis.iu.edu/~katiej/NEWM-N315/homework-seven/
 ### Homework eight
 
 https://in-info-web4.luddy.indianapolis.iu.edu/~katiej/NEWM-N315/homework-eight/
+
+Jungle Cook.
+
+### Final
+
+https://in-info-web4.luddy.indianapolis.iu.edu/~katiej/NEWM-N315/homework-eight/
+
+A recreation of the Keurig homepage.

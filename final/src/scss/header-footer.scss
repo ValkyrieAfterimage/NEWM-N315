@@ -1,0 +1,426 @@
+header {
+  .amount-container {
+    position: absolute;
+    right: -8px;
+    top: -8px;
+    background-color: #333333;
+    height: 25px;
+    width: 25px;
+    border-radius: 15px;
+
+    display: flex;
+    align-items: end;
+    justify-content: space-evenly;
+
+    span {
+      color: white;
+      font-weight: bold;
+      text-decoration: none;
+    }
+  }
+
+  .primary {
+    background-color: #ece9e4;
+    height: 156px;
+    padding: 24px 40px;
+    // display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    .primary__menu {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+
+      .logo {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        img {
+          height: 30px;
+          &:first-child {
+            border-right: 1px solid #462916;
+          }
+        }
+      }
+
+      .search {
+        position: relative;
+        margin-top: 5px;
+        img {
+          position: absolute;
+          left: 20px;
+          top: 6px;
+        }
+        input {
+          background-color: #f3f3f3;
+          height: 40px;
+          border-radius: 20px;
+          border: 1px solid #dadada;
+          padding-left: 70px;
+          width: 600px;
+
+          &::placeholder {
+            font-weight: bold;
+            color: black;
+          }
+        }
+      }
+
+      .free-shipping {
+        margin-right: -125px;
+        font-size: 15px;
+        font-weight: lighter;
+      }
+
+      .primary__menu__icons {
+        display: flex;
+        align-items: center;
+        gap: 33px;
+        margin-top: 10px;
+        .primary__menu__icon {
+          cursor: pointer;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          position: relative;
+          img {
+            height: 33px;
+          }
+          p {
+            font-size: 12px;
+            font-weight: bold;
+            color: black;
+          }
+        }
+      }
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+
+      margin: -10px;
+      gap: 6px;
+
+      a {
+        font-size: 1vw;
+        font-weight: 900;
+        line-height: 1.1875rem;
+        letter-spacing: 0;
+        color: black;
+        text-decoration: none;
+
+        padding: 15px;
+        border-radius: 30px;
+
+        &:hover {
+          background-color: white;
+        }
+
+        img {
+          height: 15px;
+          margin-right: 5px;
+        }
+
+        &.nav__deals {
+          display: flex;
+          color: #cd314a;
+        }
+      }
+    }
+  }
+
+  .mobile {
+    background-color: #ece9e4;
+
+    .mobile__menu {
+      height: 55px;
+      padding: 15px;
+
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+
+      #hamburger-icon {
+        margin: auto 0;
+        cursor: pointer;
+        z-index: 3;
+        .bar {
+          background-color: #333333;
+          width: 25px;
+          height: 3px;
+          margin: 5px 0;
+          border-radius: 1.5px;
+          transition: 0.4s;
+        }
+      }
+
+      .mobile__logo {
+        img {
+          height: 20px;
+        }
+      }
+
+      .mobile__menu__icons {
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        position: relative;
+
+        img {
+          height: 32px;
+        }
+      }
+    }
+
+    .mobile__search {
+      padding: 0 20px 10px 20px;
+      input {
+        background-color: #fff;
+        height: 45px;
+        border-radius: 45px;
+        border: 1px solid #b1b1b1;
+        padding-left: 10px;
+        width: 100%;
+
+        &::placeholder {
+          font-size: 1.125rem;
+          font-weight: bold;
+          color: #495057;
+        }
+      }
+    }
+  }
+
+  .open {
+    z-index: 100;
+    display: none;
+    transition: 0.2s;
+
+    position: absolute;
+    top: 110px;
+
+    height: 100vh;
+    width: 100%;
+
+    .open__top {
+      background-color: #fff;
+      padding: 16px;
+      .open__top__menu {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        .open__top__menu__account {
+          a {
+            color: black;
+          }
+          display: flex;
+          gap: 10px;
+        }
+      }
+    }
+
+    nav {
+      background-color: #ece9e4;
+      display: flex;
+      flex-direction: column;
+      gap: 50px;
+      padding: 16px;
+
+      a {
+        width: fit-content;
+        font-size: 1.75rem;
+        font-family: MarkOTBold;
+        letter-spacing: 0;
+        color: #705043;
+        text-decoration: none;
+        img {
+          height: 15px;
+          margin-right: 5px;
+        }
+        &.nav__deals {
+          display: flex;
+          color: #cd314a;
+        }
+      }
+    }
+  }
+}
+
+@media (width >= 1080px) {
+  .primary {
+    display: flex;
+  }
+  .mobile {
+    display: none;
+  }
+}
+
+@media (width <= 1080px) {
+  .primary {
+    display: none;
+  }
+  .mobile {
+    display: block;
+  }
+}
+
+body.open {
+  overflow: scroll;
+
+  header {
+    #hamburger-icon {
+      .top {
+        transform: rotate(-45deg) translate(-5.5px, 5.5px);
+      }
+      .middle {
+        opacity: 0;
+      }
+      .bottom {
+        transform: rotate(45deg) translate(-5.5px, -5.5px);
+      }
+    }
+    .open {
+      display: block;
+      // visibility: visible;
+    }
+  }
+}
+
+footer {
+  .footer__content {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+
+    .top {
+      min-height: 60px;
+      max-height: fit-content;
+      width: 100%;
+      background-color: #473036;
+      padding: 10px 30px;
+
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 20px;
+
+      font-size: 14px;
+      color: #fff;
+
+      .top__info {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+
+      .top__socials {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+
+        .icon {
+          width: 21px;
+          height: 21px;
+        }
+        .twitter {
+          background: url(https://www.keurig.com/medias/social-icons-2025.png?context=bWFzdGVyfGltYWdlc3wxMzA0fGltYWdlL3BuZ3xpbWFnZXMvaDhjL2g5My82ODg3NjU5MzAzNzM0Mi5wbmd8Njk4ODFjMDU4YTQ2ODBiYjBmMjA5ODQ5MGU1N2RkN2FkMzU5NDNmMjg0ZDI5OGQyY2M0ZTdhZmRmZDgyOTg0Mw) -20px
+            0 no-repeat;
+        }
+        .facebook {
+          background: url(https://www.keurig.com/medias/fb.png?context=bWFzdGVyfGltYWdlc3wzNDA3fGltYWdlL3BuZ3xpbWFnZXMvaDk1L2hkZi82MzIxNDI4NjUwMzk2Ni5wbmd8MzVkZmJjOTdhNTMzMGUxZjA0MDYxOTBhMDRmYTNmOWIwMzg1MjJmZGExMWNkMWNiOTBhMTA0Mzg4YTM0OGEyNw)
+            3px 0 no-repeat;
+        }
+        .instagram {
+          background: url(https://www.keurig.com/medias/social-icons-2025.png?context=bWFzdGVyfGltYWdlc3wxMzA0fGltYWdlL3BuZ3xpbWFnZXMvaDhjL2g0Ny82ODg3Njc1Nzg5MzE1MC5wbmd8ZDY4ZTJmMzYwNGE2ZmRmZTIxOTgyZjg3MTQ3OTEyOTgxMDgyZGEyYTk5MDA2MjgyZjUxZjYwZjkzM2JmNDdiNQ) -73px
+            0 no-repeat;
+        }
+      }
+    }
+
+    .middle {
+      padding-bottom: 40px;
+
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+
+      border-bottom: 1px solid #d2d2d2;
+
+      .middle__section {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        margin: 12px;
+        max-width: 250px;
+
+        h2 {
+          margin-bottom: 20px;
+          font-size: 1.25rem;
+          font-weight: normal;
+        }
+        a,
+        p {
+          text-decoration: none;
+          color: #2d2a26;
+          font-size: 0.875rem;
+        }
+
+        .middle__signup {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          max-width: 250px;
+          position: relative;
+
+          input {
+            background-color: white;
+            max-width: 250px;
+
+            font-weight: bold;
+            margin: 0;
+            padding: 8px;
+            border: 2px solid #d8d8d8;
+            border-radius: 4px;
+          }
+
+          .middle__signup__button {
+            position: absolute;
+            right: 0;
+            z-index: 50;
+            cursor: pointer;
+            border: 2px solid #f9c507;
+            width: 91px;
+          }
+        }
+      }
+    }
+
+    .bottom {
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+      gap: 50px;
+      margin: 15px 0 80px;
+      padding: 20px;
+
+      color: #2d2a26;
+      font-size: 12px;
+      font-style: italic;
+      a {
+        color: #2d2a26;
+      }
+
+      .bottom__links {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+      }
+    }
+  }
+}
