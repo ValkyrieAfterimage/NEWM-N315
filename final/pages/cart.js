@@ -2,9 +2,9 @@ export default function page() {
   return `
     <div class="cart">
         <div class="cart__container">
-          <img class="banner" src="./public/cart-banner.webp" alt="" />
+          <img class="banner" src="images/cart-banner.webp" alt="" />
           <div class="free-shipping">
-            <img src="./public/check.svg" alt="" />
+            <img src="images/check.svg" alt="" />
             <p>You get FREE shipping!</p>
           </div>
           <div class="cart__main">
@@ -18,7 +18,7 @@ export default function page() {
                 </div>
                 <div>
                   <button id="remove-all">
-                    <img src="./public/trash.svg" alt="" /> Remove All
+                    <img src="images/trash.svg" alt="" /> Remove All
                   </button>
                 </div>
               </div>
@@ -48,7 +48,7 @@ export default function page() {
                   <p>219.98</p>
                 </div>
                 <button class="checkout">
-                  <img src="./public/secure.svg" alt="" />Secure Checkout
+                  <img src="images/secure.svg" alt="" />Secure Checkout
                 </button>
                 <div class="or">
                   <div class="or__line"></div>
@@ -60,10 +60,10 @@ export default function page() {
                   Sign-in or create an account to enjoy member benefits
                 </p>
                 <button class="apple">
-                  <img src="./public/apple-pay.svg" alt="" />
+                  <img src="images/apple-pay.svg" alt="" />
                 </button>
                 <button class="google">
-                  <img src="./public/google-pay.svg" alt="" />
+                  <img src="images/google-pay.svg" alt="" />
                 </button>
               </div>
             </div>
@@ -106,7 +106,7 @@ export function init() {
       <div id="${cm.id}" class="cart__item">
         <div class="cart__item__left">
           <img
-            src="./public/${cm.image}"
+            src="images/${cm.image}"
             alt=""
           />
           <div class="item__info">
@@ -128,15 +128,15 @@ export function init() {
         <div class="item__options">
           <div class="buttons">
             <button>
-              <img src="./public/save.svg" alt="" />Save For Later
+              <img src="images/save.svg" alt="" />Save For Later
             </button>
             <button id="${id}-remove">
-              <img src="./public/trash.svg" alt="" />Remove
+              <img src="images/trash.svg" alt="" />Remove
             </button>
           </div>
           <div class="options__bottom">
             <div class="points">
-              +${cm.salePriceSite}9 Points <img src="./public/i.svg" alt="" />
+              +${cm.salePriceSite}9 Points <img src="images/i.svg" alt="" />
             </div>
             <div class="price">
               <p class="base">$${cm.basePrice}.98</p>

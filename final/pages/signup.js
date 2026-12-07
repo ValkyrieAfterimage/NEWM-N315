@@ -2,7 +2,7 @@ export default function page() {
   return `
     <div class="account">
         <a class="logo" href="#">
-            <img src="./public/logo.svg" alt="" />
+            <img src="images/logo.svg" alt="" />
         </a>
         <div class="account__content">
             <form id="signup-form" class="account__form">
@@ -19,7 +19,7 @@ export default function page() {
                 Already have an account? <a href="#signin">Sign In</a>
             </p>
             </form>
-            <img src="./public/pricelock.avif" alt="" />
+            <img src="images/pricelock.avif" alt="" />
         </div>
         <div class="bottom__links">
             <p>© 2026 Keurig Green Mountain, Inc. - All Rights Reserved</p>

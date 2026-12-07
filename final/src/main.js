@@ -22,7 +22,7 @@ function changeRoute() {
 }
 
 function initURLListener() {
-  loadPage("cart"); //default page
+  loadPage("coffeemakers"); //default page
   window.addEventListener("hashchange", changeRoute);
 }
 

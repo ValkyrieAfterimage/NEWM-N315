@@ -33,39 +33,39 @@ export default function page() {
           </div>
         </div>
         <div class="coffeemakers__body">
-          <img class="sale-banner" src="./public/sale-banner.webp" alt="" />
+          <img class="sale-banner" src="images/sale-banner.webp" alt="" />
           <div class="filters">
             <div class="dropdowns">
               <div class="dropdown">
                 <p>Categories</p>
-                <img src="./public/down.svg" alt="" />
+                <img src="images/down.svg" alt="" />
               </div>
               <div class="dropdown">
                 <p>Features</p>
-                <img src="./public/down.svg" alt="" />
+                <img src="images/down.svg" alt="" />
               </div>
               <div class="dropdown">
                 <p>Brew Type</p>
-                <img src="./public/down.svg" alt="" />
+                <img src="images/down.svg" alt="" />
               </div>
               <div class="dropdown">
                 <p>Reservoir</p>
-                <img src="./public/down.svg" alt="" />
+                <img src="images/down.svg" alt="" />
               </div>
               <div class="dropdown">
                 <p>Commercial</p>
-                <img src="./public/down.svg" alt="" />
+                <img src="images/down.svg" alt="" />
               </div>
               <div class="dropdown">
                 <p>Color</p>
-                <img src="./public/down.svg" alt="" />
+                <img src="images/down.svg" alt="" />
               </div>
             </div>
             <div class="sort">
               <p>Sort by</p>
               <div class="sortby">
                 <p>Popularity (all time)</p>
-                <img src="./public/down.svg" alt="" />
+                <img src="images/down.svg" alt="" />
               </div>
             </div>
           </div>
@@ -201,7 +201,7 @@ export function init() {
             <img
             id="image"
             class="coffeemaker__image"
-            src="./dist/${cm.image}"
+            src="images/${cm.image}"
             alt=""
             />
             <div class="coffeemaker__info">
@@ -238,11 +238,11 @@ export function init() {
             ${coupon}
             <div class="ratings">
                 <div class="stars">
-                <img src="./public/star-rating.webp" alt="" />
-                <img src="./public/star-rating.webp" alt="" />
-                <img src="./public/star-rating.webp" alt="" />
-                <img src="./public/star-rating.webp" alt="" />
-                <img src="./public/star-rating.webp" alt="" />
+                <img src="images/star-rating.webp" alt="" />
+                <img src="images/star-rating.webp" alt="" />
+                <img src="images/star-rating.webp" alt="" />
+                <img src="images/star-rating.webp" alt="" />
+                <img src="images/star-rating.webp" alt="" />
                 </div>
                 <p>
                 <span id="rating">${cm.rating}</span> | (<span id="rating-amount"
@@ -251,7 +251,7 @@ export function init() {
                 </p>
             </div>
             <div class="shipping">
-                <img src="./public/free-shipping.svg" alt="" />
+                <img src="images/free-shipping.svg" alt="" />
                 <p>Free Shipping</p>
             </div>
             </div>

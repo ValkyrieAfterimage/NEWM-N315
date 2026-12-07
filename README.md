@@ -42,10 +42,10 @@ https://in-info-web4.luddy.indianapolis.iu.edu/~katiej/NEWM-N315/homework-seven/
 
 https://in-info-web4.luddy.indianapolis.iu.edu/~katiej/NEWM-N315/homework-eight/
 
-Jungle Cook.
+Jungle Cook website. Includes functionality for creating custom recipes and creating and signing into an account
 
 ### Final
 
 https://in-info-web4.luddy.indianapolis.iu.edu/~katiej/NEWM-N315/homework-eight/
 
-A recreation of the Keurig homepage.
+A recreation of the Keurig homepage. Includes functionality for dynamically loading items, adding and removing them from the cart, and creating and signing into an account.

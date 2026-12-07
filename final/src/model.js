@@ -36,7 +36,7 @@ export async function loadPage(pageID) {
     if (user) {
       console.log("User is signed in:", user);
       document.body.classList.add("signedin");
-      loginImgs.forEach((b) => (b.src = "./public/account-filled.svg"));
+      loginImgs.forEach((b) => (b.src = "images/account-filled.svg"));
       loginButtons.forEach((button) =>
         button.addEventListener("click", () => {
           signout();
@@ -46,7 +46,7 @@ export async function loadPage(pageID) {
     } else {
       console.log("No user is signed in.");
       document.body.classList.remove("signedin");
-      loginImgs.forEach((b) => (b.src = "./public/account.svg"));
+      loginImgs.forEach((b) => (b.src = "images/account.svg"));
       loginButtons.forEach((button) =>
         button.addEventListener("click", () => {
           window.location.hash = "signin";
