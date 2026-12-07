@@ -1,3 +1,5 @@
+// NOTE TO SELF: TO LINK IMAGES IN A VITE PROJECT, TREAT THE PUBLIC FOLDER AS THE BASE DIRECTORY. CREATE AN IMAGES FOLDER INSIDE THE PUBLIC FOLDER, AND REFERENCE IMAGES WITH THE URL `src="images/imageurl.ext"`
+
 // firebase, vite, etc
 import "./scss/styles.scss";
 import { auth } from "./firebase/firebase.js";
